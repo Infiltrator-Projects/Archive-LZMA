@@ -31,7 +31,7 @@ if gh release view "$tag" --json isDraft > /dev/null 2>&1; then
 else
     gh release create "$tag" "dist/$run" "dist/$deb" --target "$GITHUB_SHA" --draft \
         --title "Archive-LZMA $version" \
-        --notes 'Sample provider for the Archive v1 ABI. Both installers place sample-archive-lzma.so in /System/Resources/DataTypes/Archives. Only synthetic sample data is supported.'
+        --notes 'Both installers put archive-lzma.so in /System/Resources/DataTypes/Archives. The provider ID is archive-lzma. This version only recognises test records. Real files remain unsupported.'
 fi
 verify draft
 gh release edit "$tag" --draft=false --latest
