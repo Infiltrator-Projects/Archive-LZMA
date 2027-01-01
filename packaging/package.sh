@@ -7,7 +7,7 @@ cd "$(dirname "$0")/.."
 umask 022
 readonly repository='Archive-LZMA' module='archive-lzma.so'
 readonly directory='/System/Resources/DataTypes/Archives'
-readonly package="infiltrator-archive-lzma"
+readonly package="archive-lzma"
 readonly common='6c8afb0a16d3aa74ee05d486f06afc63dd8b8ecf'
 profile=${1:?expected profile}
 output=${2:?expected output directory}
